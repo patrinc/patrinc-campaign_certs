@@ -1,0 +1,36 @@
+     Certificate Generation Script
+
+1. Certificate Template:
+   Use the 'certificate_template.pptx' PowerPoint file with the placeholder
+   '[name]' for the user's name.
+
+2. Certificate Generation:
+   The function 'create_certificate' replaces the '[name]' placeholder in the
+   template with the user's name and saves the certificate as a new PowerPoint
+   file with the user's name.
+
+3. Excel File ('certificates.xlsx'):
+   The script requires an Excel file with usernames and email addresses.
+   Ensure it contains 'usernames' and 'email address' columns.
+
+
+      Email Certificate Script
+
+1. Outlook Integration:
+   The script uses 'win32com.client' to interact with Microsoft Outlook.
+   Ensure Outlook is installed and configured with the email account.
+
+2. Excel File ('certificates.xlsx'):
+   The script requires an Excel file with usernames and email addresses.
+   Ensure it contains 'usernames' and 'email address' columns.
+
+3. Email Content:
+   Each email contains the certificate embedded as an image in the body.
+   The image is created using the user's name and should be in PNG format.
+
+4. Email Subject:
+   The subject of the email is set as 'Kudos for being CyberSecurity Aware!'
+
+5. Email Signature:
+   The email includes the signature 'Thanks, GSRC Team' after the embedded
+   certificate.
